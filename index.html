@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mom's Handmade Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #ff6f61;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+        nav {
+            text-align: center;
+            margin: 10px 0;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ff6f61;
+            font-weight: bold;
+        }
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin: 10px;
+            padding: 15px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .product img {
+            width: 100%;
+            border-radius: 5px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mom's Handmade Shop</h1>
+        <p>Beautiful handcrafted bags, hats, scarves, and more!</p>
+    </header>
+
+    <nav>
+        <a href="#bags">Bags</a>
+        <a href="#hats">Hats</a>
+        <a href="#scarves">Scarves</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <div class="product" id="bags">
+            <img src="images/bag1.jpg" alt="Handmade Bag">
+            <h3>Handmade Bag</h3>
+            <p>$35.00</p>
+        </div>
+        <div class="product" id="hats">
+            <img src="images/hat1.jpg" alt="Crocheted Hat">
+            <h3>Crocheted Hat</h3>
+            <p>$20.00</p>
+        </div>
+        <div class="product" id="scarves">
+            <img src="images/scarf1.jpg" alt="Cozy Scarf">
+            <h3>Cozy Scarf</h3>
+            <p>$25.00</p>
+        </div>
+    </main>
+
+    <footer id="contact">
+        <p>Contact us at <a href="mailto:example@email.com" style="color:#ff6f61;">example@email.com</a></p>
+        <p>&copy; 2025 Mom's Handmade Shop</p>
+    </footer>
+</body>
+</html>
